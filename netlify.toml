@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "static"
+
+[[edge_functions]]
+  function = "main"
+  path = "/*"
